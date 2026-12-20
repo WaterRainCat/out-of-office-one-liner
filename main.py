@@ -7,9 +7,9 @@ Writes a single auto-reply line (200 characters or fewer) to
 import os
 
 LINE = (
-    "I'm out of office until Monday. This auto-reply has read your email, "
-    "understood it perfectly, and made an executive decision to do "
-    "absolutely nothing."
+    "Out of office until Monday. This auto-reply read your email, "
+    "marked it as handled, forwarded it to nobody, and "
+    "executive-decided to do absolutely nothing."
 )
 
 

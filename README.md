@@ -4,9 +4,9 @@
 
 # Out-of-Office One-Liner
 
-> I'm out of office until Monday. This auto-reply has read your email, understood it perfectly, and made an executive decision to do absolutely nothing.
+> Out of office until Monday. This auto-reply read your email, marked it as handled, forwarded it to nobody, and executive-decided to do absolutely nothing.
 
-The joke: the auto-reply itself becomes the smug coworker. It doesn't claim the email went unread — it read it, understood it *perfectly*, and then, with full corporate ceremony ("an executive decision"), chose to do "absolutely nothing." The triple beat (read → understood → did nothing) builds like a status report and lands on the strongest word last.
+The joke: the auto-reply itself becomes the smug coworker performing fake productivity. Every beat is a real office move that accomplishes nothing — it read the email, marked it *as handled*, forwarded it *to nobody* — and then, with full corporate ceremony compressed into one verb ("executive-decided"), chose to do "absolutely nothing." The escalating status-report rhythm builds through concrete actions and still lands on the strongest word last.
 
 ## How it runs
 
